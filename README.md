@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning Jetpack Compose
+🌱 I’m currently learning Anything
 
 
 ## 🌐 Socials:
