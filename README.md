@@ -1,5 +1,9 @@
 # 💫 About Me:
-🌱 I’m currently learning Anything
+### Hi, I'm Aman 👋
+
+Software Developer, building full-stack web and mobile apps
+with Django, React and Jetpack Compose, and LLM features with LangChain and RAG.
+B.Tech CSE (AI & ML), graduating 2027.
 
 
 ## 🌐 Socials:
